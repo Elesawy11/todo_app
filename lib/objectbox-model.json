@@ -1,0 +1,52 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:7718296046731227792",
+      "lastPropertyId": "5:4225493882083116403",
+      "name": "NoteModelBox",
+      "properties": [
+        {
+          "id": "1:5533172861868821187",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8512506785764993620",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:2386719776073412942",
+          "name": "content",
+          "type": 9
+        },
+        {
+          "id": "4:1492020841553969844",
+          "name": "date",
+          "type": 9
+        },
+        {
+          "id": "5:4225493882083116403",
+          "name": "color",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:7718296046731227792",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
